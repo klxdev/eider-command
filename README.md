@@ -42,14 +42,14 @@ In your package's `eider.toml`:
 ```toml
 [deps.command]
 git = "https://github.com/klxdev/eider-command.git"
-version = "0.7.0"
+version = "0.8.0"
 ```
 
 ## Not done yet
 
 - Nested subcommands (an enum inside an enum, `tool remote add`) and help for them.
 - Man page generation.
-- A reflective typed configuration record (defaults, TOML, environment, flags; it would depend on eider-toml).
+- A reflective typed configuration record (defaults, TOML, environment, flags; it would depend on eider-toml). eider-lang's `std/config` reads settings from those layers as typed values, but not into a record of your own.
 - Completion of values (file names, a fixed set of choices), and `--flag value` suggestions for `Option` enums.
 
 ## Development
